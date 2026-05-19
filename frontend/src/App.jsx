@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 
-const API = "http://localhost:8000";
+const API = "https://nyc-taxi-backend.onrender.com";
 
 // ── Màu sắc theo tông báo cáo ──────────────────────────────
 const COLORS = {
