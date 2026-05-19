@@ -17,12 +17,15 @@ app = FastAPI(
 # Khi chạy local: React chạy port 5173, FastAPI chạy port 8000
 app.add_middleware(
     CORSMiddleware,
-    allow_origins     = ["http://localhost:5173", "http://localhost:3000"],
+    allow_origins     = [
+        "http://localhost:5173",
+        "http://localhost:3000",
+        "https://nyc-taxi-web.vercel.app",  # ← Thêm dòng này
+    ],
     allow_credentials = True,
     allow_methods     = ["*"],
     allow_headers     = ["*"],
 )
-
 
 # ══════════════════════════════════════════════════════════════
 # SCHEMA — Định nghĩa dữ liệu đầu vào cho Tab 2 (nhập tay)
